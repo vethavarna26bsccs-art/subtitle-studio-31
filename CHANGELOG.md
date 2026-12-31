@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [aef40ff] - 2026-12-31 12:44:00 IST
+
+- **Progression**: `8d4777d` --> `aef40ff`
+- **Old Commit Hash**: `8d4777d`
+- **New Commit Hash**: `aef40ff`
+- **Timestamp (IST)**: `2026-12-31 12:44:00 IST`
+- **Commit Message**: `video upload`
+
+### Progression Summary
+Built the complete Subtitle Studio Flutter app with Welcome, Registration, Login, Home Dashboard, Translate Editor, Review Preview, Profile, and Beginner Guide screens.
+Added secure salted password hashing in AuthService and offline subtitle project storage with sample Tamil and Hindi projects in ProjectStore.
+Added language selection options for Tamil, Telugu, Malayalam, Hindi, Kannada, and English with preferred subtitle language settings in Profile.
+Added the Video Upload feature on the Home Dashboard displaying the uploaded video name, thumbnail preview, and animated upload status.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__12-00-13.log is the newest session log and was staged alongside the Subtitle Studio changes.
+It corresponds directly to the interactive build session for Subtitle Studio, authentication screens, dashboard navigation, and the video upload feature.
+An earlier log, setup/keylogger/Windows/logs/2026-12-31__11-53-00.log, captures the initial workspace setup prior to development.
+All staged application files passed flutter analyze and flutter test before committing.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
